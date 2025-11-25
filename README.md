@@ -7,12 +7,11 @@ I'm a Software Engineer, I'm passionate about sharing knowledge, documentation, 
 
 **Here's a quick summary about me**:
 
-- 😊 Pronouns: He/him
-- 💡 Fun fact: I automate, build bots, FastAPI, Django and Python for a living.
-- 🌱 I’m currently learning OPenCV, Computer Vision, Rust and Python(Family).
-- 😊 I’m looking for help with open source projects, hackathons, internships, and entry-level opportunities.
-- 💼 Job interests: Software Engineer, BackEnd, APis, Bots(Telegram, Financial Analysis) Automation.
-- 📫 You can [view my resume](#) and contact me by emailing mailto:amthetony@gmail.com.
+- 💡 Fun fact: I spend much of my time studying about blockchains and building what picks my interest. I automate, build bots, for a living.
+- 🌱 I’m currently learning Rust and Clarity.
+- 😊 I'll love to contribute to open source projects, hackathons, internships, and building opportunities.
+- 💼 Job interests:Blockchain, DApps, BackEnd, APis, Bots(Telegram, Farcaster mini app) Automation.
+- 📫 You can [view my resume](#) and contact me by emailing mailto:tonieschi@gmail.com.
 
 ---
 
